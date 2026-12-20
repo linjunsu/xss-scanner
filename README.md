@@ -85,4 +85,4 @@ python xss_scanner_standalone.py -f urls.txt -w 5
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
